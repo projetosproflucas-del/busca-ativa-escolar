@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permanência Ativa — Família × Escola × Rede de Proteção</title>
+<meta name="description" content="Permanência Ativa — Família × Escola × Rede de Proteção. Faltas, notificações/mediações e informativos — família, escola e rede de proteção no mesmo banco, em tempo real.">
+<meta name="apple-mobile-web-app-title" content="Permanência Ativa">
+<meta name="theme-color" content="#0b5d4e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=2026.12.28.12">
+</head>
+<body>
+<header id="topbar" class="hidden">
+  <div>
+    <div class="brand-lockup"><img class="brand-icon" src="icon-192.png" alt="Logo Permanência Ativa"><div><h1 id="schoolTitle">Permanência Ativa</h1><p class="brand-tagline">Família × Escola × Rede de Proteção</p></div></div>
+    <p id="whoami"></p>
+  </div>
+  <div class="top-actions">
+    <label id="unitWrap" class="hidden">Unidade
+      <select id="unitSel"></select>
+    </label>
+    <label>Ano letivo
+      <select id="yearSel"></select>
+    </label>
+    <button id="btnRefresh" type="button">↻ Atualizar</button>
+    <button id="btnLogout" type="button">Sair</button>
+  </div>
+</header>
+
+<main id="app"><p class="muted center">Carregando…</p></main>
+
+<div id="modal" class="hidden"><div id="modalCard"></div></div>
+<div id="toast" class="hidden"></div>
+
+<script src="config.js"></script>
+<script src="app.js?v=2026.12.28.12"></script>
+<script src="extras-data.js?v=2026.12.28.12"></script>
+<script src="extras.js?v=2026.12.28.12"></script>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js?v=2026.12.28.12').then(reg => {
+    reg.update().catch(()=>{});
+    reg.addEventListener('updatefound', () => {
+      const nw = reg.installing;
+      if (nw) nw.addEventListener('statechange', () => {
+        if (nw.state === 'installed' && navigator.serviceWorker.controller && window.checkForUpdate) checkForUpdate();
+      });
+    });
+  }).catch(()=>{});
+</script>
+</body>
+</html>

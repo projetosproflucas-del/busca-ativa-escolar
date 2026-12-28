@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se você usar este software, cite-o conforme abaixo."
+title: "Permanência Ativa — Família × Escola × Rede de Proteção"
+abstract: "Sistema web para permanência escolar: chamada, faltas, busca ativa, notificações/mediações, portal dos responsáveis, Conselho Tutelar/Rede de Proteção, acompanhamento pedagógico e gestão escolar."
+type: software
+authors:
+  - family-names: "Moreira Soares"
+    given-names: "Lucas Henrique"
+version: "2026.12.28.12"
+date-released: "2026-12-28"
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/projetosproflucas-del/busca-ativa-escolar"
+keywords:
+  - permanência escolar
+  - busca ativa escolar
+  - educação
+  - assistência social
+  - rede de proteção
