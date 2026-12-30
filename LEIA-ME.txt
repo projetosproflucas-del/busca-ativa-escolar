@@ -1,0 +1,55 @@
+Permanência Ativa — site público com SEO ampliado (30/12/2026, mudanças da tarde)
+
+Projeto nascido no primeiro semestre de 2024 (formulação e vivência de 16 processos);
+2025 automação em planilhas ainda manuais; 02/2026 início no formato de programa atual.
+Autor e idealizador: Lucas Henrique Moreira Soares.
+José Neto de Oliveira Felippe escreveu com ele a publicação; professora Adriana Cantini
+(Unipampa) e professora Cinthia Maria Felicio (IF Goiano) são referências acadêmicas.
+
+Esta página mostra percurso e resultado — o que a plataforma faz, sem o como
+(sem receita, sem link do código). Contato e parcerias de teste/publicações
+científicas: projetosproflucas@gmail.com
+
+Mudanças desta versão:
+- Infrequência: regra da SEDUC (3 faltas seguidas) separada da plataforma
+  (listagem diária, alerta na segunda falta, chamado de atenção).
+- Chamada só pelo que faz: identifica por foto, digitar/encontrar por número
+  da chamada, professor faz em sala.
+- Professores separados dos alunos: tópico Formação contínua (acordos,
+  faltas, aulas dadas, ocorrências abertas, combinados com status,
+  observação de ambas as partes).
+- Aba exclusiva de Acolhimento (retorno depois de faltas seguidas).
+- Painel da gestão com quantitativo de tudo (ocorrências etc.) e imagem
+  de simulação do painel com números fictícios (saiu o simulador do leitor).
+- Portal dos responsáveis com Posso ajudar para estudantes e pais.
+- Aviso de alinhamento à LGPD vigente em 2026 e às regras da SEDUC.
+- FAQ nova: descentralizado, não substitui, dados sensíveis, quem criou,
+  serviço não pago, parcerias e estimativa de horas (cerca de 360h de
+  busca ativa em 2024–2025 + horas de programação).
+
+Páginas incluídas em docs/:
+- index.html — página principal
+- permanencia-escolar.html — Permanência escolar
+- aluno-faltando-muito.html — Aluno faltando muito: o que fazer
+- busca-ativa-escolar.html — Como trabalhar a busca ativa escolar
+- prevencao-evasao-escolar.html — Prevenção da evasão e do abandono escolar
+- gestao-escolar-sistema.html — Sistema de gestão escolar e coordenação pedagógica
+- inovacao-ia-educacao.html — Inovação e inteligência artificial na educação
+- sitemap.xml — lista todas as páginas para buscadores
+- robots.txt — permite indexação e aponta o sitemap
+
+Como subir no GitHub Pages:
+1. Abra https://github.com/projetosproflucas-del/busca-ativa-escolar/upload
+2. Envie a pasta docs inteira, mantendo a estrutura docs/ (não envie só o index.html).
+3. Confirme o commit.
+4. Confira https://projetosproflucas-del.github.io/busca-ativa-escolar/
+
+Para acelerar a descoberta no Google (opcional, feito pelo dono da conta):
+1. Abra o Google Search Console e adicione a propriedade do site.
+2. Envie o sitemap: https://projetosproflucas-del.github.io/busca-ativa-escolar/sitemap.xml
+3. Use "Inspeção de URL" na página principal e solicite indexação.
+
+Observação honesta: SEO aumenta a chance de aparecer nas buscas, mas nenhum site
+pode garantir posição no Google. Indexação e ranking levam tempo.
+
+Licença AGPL-3.0.
