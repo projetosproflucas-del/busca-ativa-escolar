@@ -1,3 +1,36 @@
+Permanência Ativa — site com vídeo, estética .3 e logo novo (31/12/2026)
+
+Mudança desta versão: nova estética limpa da plataforma .3 (fundo claro,
+blocos brancos, verde #0b5d4e, dourado) em todas as páginas e logo novo
+(docs/logo.webp + docs/favicon.png) com Acolher • Mediar (dourado) •
+Transformar no topo, no hero e no rodapé. Conteúdo, vídeo, guias SEO,
+autoria e FAQ mantidos. Sem receita e sem link do código.
+
+Como subir: extrair e enviar a pasta docs INTEIRA (inclui .mp4, poster,
+logo.webp e favicon.png) em
+https://github.com/projetosproflucas-del/busca-ativa-escolar/upload
+confirmar o commit e conferir
+https://projetosproflucas-del.github.io/busca-ativa-escolar/
+
+---
+Permanência Ativa — site com vídeo de apresentação (31/12/2026)
+
+Mudança desta versão: saíram os cards repetitivos de apresentação
+(Falta é um sinal, Como funciona, Funcionalidades, Acolhimento e
+Painel da gestão) e entrou, no lugar, o vídeo de apresentação da
+plataforma (docs/apresentacao-plataforma.mp4, 5min47, vertical,
+com poster docs/apresentacao-poster.jpg), dizendo também que pode
+ser usado como site no navegador ou baixado como aplicativo.
+Mantidos: percurso, guias SEO, autoria, perguntas frequentes e
+como citar. Sem receita e sem link do código.
+
+Como subir: enviar a pasta docs INTEIRA (agora inclui o .mp4 de
+12 MB e o poster) em
+https://github.com/projetosproflucas-del/busca-ativa-escolar/upload
+confirmar o commit e conferir
+https://projetosproflucas-del.github.io/busca-ativa-escolar/
+
+---
 Permanência Ativa — site público com SEO ampliado (30/12/2026, mudanças da tarde)
 
 Projeto nascido no primeiro semestre de 2024 (formulação e vivência de 16 processos);
@@ -53,3 +86,5 @@ Observação honesta: SEO aumenta a chance de aparecer nas buscas, mas nenhum si
 pode garantir posição no Google. Indexação e ranking levam tempo.
 
 Licença AGPL-3.0.
+
+Atualização 31/12/2026: adicionada a seção Metodologia — processo em espiral (vivência, desafio, busca, entrevista, protótipo, teste, erro, correção e novo ciclo), com diagrama na nova estética e link no menu.
